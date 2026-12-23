@@ -1,0 +1,19 @@
+# Half Point Grader
+
+> Half Point Grader is a fast grade chart for teachers on iPhone and iPad: enter the number of questions and see every score, with free half and quarter points. No ads.
+
+Half Point Grader is an iPhone and iPad app by Hau Ha Cong for elementary, middle and high school teachers, tutors and homeschool parents.
+
+- App Store: https://apps.apple.com/us/app/id6842780333
+- Website and support: https://hauhc93.github.io/halfpointgrader/
+- Privacy: https://hauhc93.github.io/halfpointgrader/privacy.html
+
+## Facts
+- What is Half Point Grader? Half Point Grader is a grade chart app for teachers on iPhone and iPad. Enter how many questions are on a test and every score appears instantly, including half and quarter points. The chart is free with no ads and no account; Pro is a one-time purchase that adds letter grades and saved tests.
+- How do I grade with half points? Tap ½ (or ¼) above the chart. Half and quarter points are free.
+- Can I count right answers instead of wrong ones? Yes. Switch between # Wrong and # Right above the chart.
+- How do I use my school's grading scale? With Pro, open Settings → Grading scale. Pick Standard, Plus / Minus or Strict, or type your own minimum for each letter.
+- How do I restore Pro on a new iPhone? Open Settings in the app and tap Restore Purchases, signed in with the same Apple Account you used to buy. Pro is a one-time purchase, not a subscription.
+- Where is my data stored? On your device, and your saved tests sync through your own private iCloud. There is no account and no server.
+- Can I see more grades at once? Yes. Settings → Layout → Compact shows two or more columns of grades. On iPad you get even more.
+- How do bonus points work? With Pro, Settings → Extra credit adds bonus points to every score. Turn on “Allow scores over 100%” if your class uses it.
